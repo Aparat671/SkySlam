@@ -1,0 +1,11 @@
+name: SkySlam
+version: 1.0.0
+main: ru.skyslam.SkySlamPlugin
+api-version: '1.21'
+commands:
+  skyslam:
+    description: Выдать Воздушный кулак
+    permission: skyslam.give
+permissions:
+  skyslam.give:
+    default: op
